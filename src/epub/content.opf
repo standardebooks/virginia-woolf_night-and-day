@@ -31,27 +31,27 @@
 		<dc:title id="title">Night and Day</dc:title>
 		<meta property="file-as" refines="#title">Night and Day</meta>
 		<dc:subject id="subject-1">London (England)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Young women--Fiction</dc:subject>
-		<dc:subject id="subject-3">Love stories</dc:subject>
-		<dc:subject id="subject-4">Domestic fiction</dc:subject>
-		<dc:subject id="subject-5">Mothers and daughters--Fiction</dc:subject>
-		<dc:subject id="subject-6">Triangles (Interpersonal relations)--Fiction</dc:subject>
-		<dc:subject id="subject-7">Biographers--Fiction</dc:subject>
-		<dc:subject id="subject-8">Poets--Family relationships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008106611</meta>
+		<dc:subject id="subject-2">Young women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008114026</meta>
+		<dc:subject id="subject-3">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh86004353</meta>
+		<dc:subject id="subject-5">Mothers and daughters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107237</meta>
+		<dc:subject id="subject-6">Triangles (Interpersonal relations)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008112615</meta>
+		<dc:subject id="subject-7">Biographers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2007101991</meta>
+		<dc:subject id="subject-8">Poets--Family relationships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
